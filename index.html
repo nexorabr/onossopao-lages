@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>O Nosso Pão | Panificadora em Lages</title>
+<meta name="description" content="Pães, tortas, doces e salgados no Centro de Lages. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--forno:#2a1a12;--tijolo:#b4532e;--toldo:#8b8378;--bege:#e3d0ad;--creme:#f8f0e1;--ouro:#d9983f;--txt:#2a1a12}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito Sans',sans-serif;color:var(--txt);background:var(--creme);font-size:17px;line-height:1.55;overflow-x:clip}
+h1,h2,h3{font-family:'Yeseva One',serif;font-weight:400;line-height:1.05}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin:0 auto}
+section{padding:72px 0}
+.rot{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--tijolo);margin-bottom:14px}
+.esc .rot{color:var(--ouro)}
+.btn{display:inline-block;background:var(--ouro);color:var(--forno);font-weight:800;text-decoration:none;padding:16px 26px;border-radius:4px;border:2px solid var(--forno);box-shadow:4px 4px 0 var(--forno);font-size:16px}
+.btn.b2{background:transparent;color:var(--creme);border-color:var(--creme);box-shadow:4px 4px 0 var(--ouro)}
+.esc{background:var(--forno);color:var(--creme)}
+/* barra */
+.bar{position:sticky;top:0;z-index:20;background:var(--forno);color:var(--creme);border-bottom:3px solid var(--tijolo)}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.bar b{font-family:'Yeseva One',serif;font-weight:400;font-size:20px}
+.bar a.btn{padding:9px 16px;font-size:14px;box-shadow:none;border-width:1px}
+/* topo */
+.topo{background:var(--forno);color:var(--creme);padding:0}
+.topo .g{display:grid;grid-template-columns:minmax(0,1fr);}
+.topo .foto{aspect-ratio:4/3.4;overflow:hidden}
+.topo .tx{padding:36px 20px 52px}
+.topo h1{font-size:clamp(46px,13vw,92px);margin-bottom:20px}
+.topo h1 em{font-style:normal;color:var(--ouro)}
+.topo p{font-size:19px;max-width:30em;margin-bottom:28px;color:#eadcc2}
+.topo .bt{display:flex;flex-wrap:wrap;gap:16px}
+.toldo{height:18px;background:repeating-linear-gradient(90deg,var(--toldo) 0 36px,#a39b8f 36px 72px)}
+@media(min-width:880px){
+ .topo .g{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:640px}
+ .topo .foto{order:2;aspect-ratio:auto;height:100%}
+ .topo .tx{display:flex;flex-direction:column;justify-content:center;padding:60px 56px 60px max(20px,calc((100vw - 1120px)/2))}
+}
+/* faixa */
+.faixa{background:var(--tijolo);color:#fff;padding:26px 0}
+.faixa .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px;text-align:center}
+.faixa b{display:block;font-family:'Yeseva One',serif;font-weight:400;font-size:23px;line-height:1.1}
+.faixa span{font-size:14px;letter-spacing:.04em}
+@media(min-width:760px){.faixa .wrap{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* vitrine */
+h2{font-size:clamp(34px,8vw,56px);margin-bottom:16px}
+.intro{max-width:34em;margin-bottom:40px;font-size:18px}
+.vit{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border:2px solid var(--forno);box-shadow:6px 6px 0 var(--bege);display:flex;flex-direction:column}
+.card .pic{aspect-ratio:1/1;overflow:hidden;border-bottom:2px solid var(--forno)}
+.card .in{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:30px}
+.card p{flex:1}
+.card .btn{align-self:flex-start;padding:12px 20px;font-size:15px;box-shadow:3px 3px 0 var(--forno)}
+@media(min-width:700px){.vit{grid-template-columns:repeat(2,minmax(0,1fr))}.vit .card:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row}.vit .card:last-child:nth-child(odd) .pic{width:50%;aspect-ratio:auto;border-bottom:0;border-right:2px solid var(--forno)}.vit .card:last-child:nth-child(odd) .in{justify-content:center}}
+@media(min-width:1000px){.vit{grid-template-columns:repeat(3,minmax(0,1fr))}.vit .card:last-child:nth-child(odd){grid-column:auto;flex-direction:column}.vit .card:last-child:nth-child(odd) .pic{width:auto;aspect-ratio:1/1;border-right:0;border-bottom:2px solid var(--forno)}}
+/* frase */
+.frase{background:var(--bege);text-align:center;padding:96px 0}
+.frase p{font-family:'Yeseva One',serif;font-size:clamp(34px,8.6vw,76px);line-height:1.08;max-width:15em;margin:0 auto}
+/* encomenda */
+.enc .g{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;align-items:center}
+.enc .pic{aspect-ratio:4/3;overflow:hidden;border:3px solid var(--creme)}
+.enc ul{list-style:none;margin:22px 0 30px}
+.enc li{padding:14px 0;border-top:1px solid #5a4030;font-size:18px}
+.enc li:last-child{border-bottom:1px solid #5a4030}
+@media(min-width:860px){.enc .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}}
+/* casa */
+.casa .g{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.casa .pic{aspect-ratio:3/2;overflow:hidden;border:2px solid var(--forno);box-shadow:8px 8px 0 var(--tijolo)}
+.casa .placa{margin-top:22px;display:inline-block;background:var(--forno);color:var(--creme);padding:14px 20px;font-family:'Yeseva One',serif;font-size:20px;letter-spacing:.03em}
+@media(min-width:860px){.casa .g{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:64px;align-items:center}}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gal div{overflow:hidden;aspect-ratio:1/1}
+.gal .l{grid-column:1/-1;aspect-ratio:16/10}
+@media(min-width:800px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .l{grid-column:span 2;aspect-ratio:auto}}
+/* depo */
+.dep{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.dep blockquote{background:var(--creme);color:var(--txt);padding:30px 26px;border-left:8px solid var(--ouro);font-size:19px}
+.dep cite{display:block;margin-top:16px;font-style:normal;font-weight:800;font-size:15px;color:var(--tijolo)}
+@media(min-width:800px){.dep{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+.ped{background:var(--bege)}
+form fieldset{border:0;margin:20px 0}
+legend{font-family:'Yeseva One',serif;font-size:26px;margin-bottom:14px}
+form label{cursor:pointer}
+fieldset label{display:block;background:#fff;border:2px solid var(--forno);padding:14px 16px;margin-bottom:10px;font-weight:600}
+fieldset label input{margin-right:10px;accent-color:var(--tijolo);width:18px;height:18px;vertical-align:-3px}
+label:has(input[type=checkbox]:checked){background:var(--forno);color:var(--creme)}
+label:has(:focus-visible){outline:3px solid var(--tijolo);outline-offset:2px}
+form>label{display:block;font-weight:800;margin-bottom:8px}
+form input[type=text]{width:100%;padding:14px;border:2px solid var(--forno);font:inherit;background:#fff}
+[data-msg]{background:#fff;border:2px dashed var(--forno);padding:16px;margin:20px 0;font-size:16px}
+.ped .wrap{max-width:720px}
+/* duvidas */
+details{border-top:2px solid var(--forno);padding:20px 0}
+details:last-of-type{border-bottom:2px solid var(--forno)}
+summary{font-family:'Yeseva One',serif;font-size:24px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:'+';color:var(--tijolo)}
+details[open] summary::after{content:'\2013'}
+details p{margin-top:12px;max-width:40em}
+.duv .wrap{max-width:820px}
+/* horario */
+.hor .g{display:grid;grid-template-columns:minmax(0,1fr);gap:36px}
+.hor table{width:100%;border-collapse:collapse;font-size:18px}
+.hor td{padding:13px 0;border-bottom:1px solid #5a4030}
+.hor td:last-child{text-align:right;font-weight:800}
+.hor address{font-style:normal;font-size:20px;margin-bottom:24px}
+@media(min-width:800px){.hor .g{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}}
+footer{background:#1c110b;color:#bfae92;padding:36px 20px 110px;text-align:center;font-size:14px}
+/* fixo */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;transform:translateY(170%);transition:transform .35s}
+.fixo.on{transform:none}
+.fixo a{display:block;text-align:center}
+@media(min-width:880px){.fixo{left:auto;width:260px}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap"><b>O Nosso Pão</b><a class="btn" data-btn data-botao-topo href="https://wa.me/5549933807610?text=Oi!%20Vim%20pelo%20site%20da%20O%20Nosso%20P%C3%A3o." target="_blank" rel="noopener">Pedir</a></div></header>
+
+<div class="topo">
+ <div class="g">
+  <div class="foto" data-entra="foto"><div class="pic" style="height:100%"><img src="img/f3.jpg" alt="Croissants dourados num prato" style="object-position:50% 60%"></div></div>
+  <div class="tx">
+   <p class="rot" style="color:var(--ouro);font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px" data-abre="0">Panificadora no Centro de Lages</p>
+   <h1 data-abre="1">Pão, torta e <em>doce</em> do dia</h1>
+   <p data-abre="2">Croissant dourado para o café, torta para a mesa de domingo, salgado para a festa. A gente faz, você passa aqui ou pede pelo WhatsApp.</p>
+   <div class="bt" data-cta-topo data-abre="3">
+    <a class="btn" data-btn href="https://wa.me/5549933807610?text=Oi!%20Vim%20pelo%20site%20da%20O%20Nosso%20P%C3%A3o%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+    <a class="btn b2" data-btn href="#vitrine">Ver a vitrine</a>
+   </div>
+  </div>
+ </div>
+</div>
+<div class="toldo"></div>
+
+<div class="faixa"><div class="wrap">
+ <div><b>4,4</b><span>nota no Google</span></div>
+ <div><b>75</b><span>avaliações</span></div>
+ <div><b>Seg a Sáb</b><span>de manhã cedo</span></div>
+ <div><b>Encomendas</b><span>aceitamos</span></div>
+</div></div>
+
+<section id="vitrine"><div class="wrap">
+ <p class="rot">A vitrine</p>
+ <h2>O que sai do forno</h2>
+ <p class="intro">Cinco coisas para escolher hoje. Os valores e o que está disponível no dia a gente passa na conversa.</p>
+ <div class="vit">
+  <article class="card"><div class="pic"><img src="img/c3a.jpg" alt="Croissants" loading="lazy"></div><div class="in"><h3>Croissants</h3><p>Para o café da manhã ou o lanche da tarde, quentinhos de preferência.</p><a class="btn" data-btn href="https://wa.me/5549933807610?text=Oi!%20Vim%20pelo%20site%20e%20quero%20croissants.%20Quanto%20custa%3F" target="_blank" rel="noopener">Pedir croissants</a></div></article>
+  <article class="card"><div class="pic"><img src="img/f1.jpg" alt="Torta folhada" loading="lazy"></div><div class="in"><h3>Torta folhada</h3><p>Para levar na visita, no almoço de família ou no café com as amigas.</p><a class="btn" data-btn href="https://wa.me/5549933807610?text=Oi!%20Vim%20pelo%20site%20e%20quero%20uma%20torta.%20Quais%20tem%20hoje%3F" target="_blank" rel="noopener">Pedir torta</a></div></article>
+  <article class="card"><div class="pic"><img src="img/c2a.jpg" alt="Bandeja de pãezinhos" loading="lazy"></div><div class="in"><h3>Pães e salgados</h3><p>Bandeja cheia para a reunião, o aniversário ou o coffee break da empresa.</p><a class="btn" data-btn href="https://wa.me/5549933807610?text=Oi!%20Vim%20pelo%20site%20e%20quero%20p%C3%A3es%20e%20salgados.%20Como%20funciona%3F" target="_blank" rel="noopener">Pedir salgados</a></div></article>
+  <article class="card"><div class="pic"><img src="img/f4.jpg" alt="Cuca com farofa" loading="lazy" style="object-position:50% 80%"></div><div class="in"><h3>Cuca</h3><p>Aquele bolo de farofa doce que combina com café e com sábado de tarde.</p><a class="btn" data-btn href="https://wa.me/5549933807610?text=Oi!%20Vim%20pelo%20site%20e%20quero%20uma%20cuca.%20Tem%20hoje%3F" target="_blank" rel="noopener">Pedir cuca</a></div></article>
+  <article class="card"><div class="pic"><img src="img/c5a.jpg" alt="Doce com chocolate e morango" loading="lazy"></div><div class="in"><h3>Doces</h3><p>Para fechar o almoço ou presentear alguém: chocolate, creme e morango.</p><a class="btn" data-btn href="https://wa.me/5549933807610?text=Oi!%20Vim%20pelo%20site%20e%20quero%20doces.%20Quais%20tem%20hoje%3F" target="_blank" rel="noopener">Pedir doces</a></div></article>
+ </div>
+</div></section>
+
+<section class="frase"><div class="wrap"><p data-palavras>Pão fresco muda a mesa. A gente cuida do forno, você cuida de quem vai sentar.</p></div></section>
+
+<section class="enc esc"><div class="wrap"><div class="g">
+ <div data-entra="foto"><div class="pic"><img src="img/f2.jpg" alt="Bandeja de salgados" loading="lazy"></div></div>
+ <div>
+  <p class="rot">Encomendas</p>
+  <h2>Tem festa? Tem coffee break?</h2>
+  <p>A placa da loja já diz: aceitamos encomendas. Conte para a gente o que você precisa e para quando.</p>
+  <ul><li>Pães, tortas, doces e salgados</li><li>Coffee break para empresa e reunião</li><li>Encomenda para aniversário e comemoração</li></ul>
+  <a class="btn" data-btn href="https://wa.me/5549933807610?text=Oi!%20Vim%20pelo%20site%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Fazer uma encomenda</a>
+ </div>
+</div></div></section>
+
+<section class="casa"><div class="wrap"><div class="g">
+ <div>
+  <p class="rot">A casa</p>
+  <h2>No Centro de Lages, na Rua Correia Pinto</h2>
+  <p>É só chegar na Correia Pinto, 41, e procurar o toldo e o letreiro da panificadora. Quem passa por ali já leva o pão da semana.</p>
+  <span class="placa">Pães · Tortas · Doces · Salgados</span>
+ </div>
+ <div data-entra="foto"><div class="pic"><img src="img/f0.jpg" alt="Fachada da panificadora O Nosso Pão" loading="lazy"></div></div>
+</div></div></section>
+
+<section style="background:#fff"><div class="wrap">
+ <p class="rot">Galeria</p>
+ <h2>Mais um pouco da vitrine</h2>
+ <div class="gal" style="margin-top:28px">
+  <div class="l"><img src="img/c1a.jpg" alt="Torta folhada de perto" loading="lazy"></div>
+  <div><img src="img/c3b.jpg" alt="Croissant de perto" loading="lazy"></div>
+  <div><img src="img/c2b.jpg" alt="Pãezinhos na bandeja" loading="lazy"></div>
+  <div><img src="img/c4a.jpg" alt="Cuca e embalagem da casa" loading="lazy"></div>
+  <div><img src="img/f5.jpg" alt="Doce de chocolate com morango" loading="lazy"></div>
+  <div class="l"><img src="img/c0a.jpg" alt="Letreiro da loja" loading="lazy" style="object-position:50% 40%"></div>
+ </div>
+</div></section>
+
+<section class="esc"><div class="wrap">
+ <p class="rot">Quem já passou por aqui</p>
+ <h2 style="margin-bottom:34px">Quem deu 5 estrelas</h2>
+ <div class="dep">
+  <blockquote>Minha padaria preferida de Lages! O melhor risoles que já comi. Parabéns pela padaria e pelo ótimo atendimento de sempre.<cite>Renata L., no Google</cite></blockquote>
+  <blockquote>Bom dia! Sempr fui muito bem atendida, funcionários sempre ativos e rápidos, se não  tem o produto  logo orienam a outro no lugar. Obrigado  pela atenção.<cite>Ieda A., no Google</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="ped"><div class="wrap">
+ <p class="rot">Monte o seu pedido</p>
+ <h2>Escolha e mande no WhatsApp</h2>
+ <form data-pedido="5549933807610" data-oi="Oi, O Nosso Pão! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="croissants">Croissants</label>
+   <label><input type="checkbox" value="torta folhada">Torta folhada</label>
+   <label><input type="checkbox" value="pães e salgados">Pães e salgados</label>
+   <label><input type="checkbox" value="cuca">Cuca</label>
+   <label><input type="checkbox" value="doces">Doces</label>
+   <label><input type="checkbox" value="encomenda para festa ou coffee break">Encomenda (festa ou coffee break)</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label>
+  <input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, O Nosso Pão! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5549933807610" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="duv"><div class="wrap">
+ <p class="rot">Dúvidas</p>
+ <h2 style="margin-bottom:30px">Antes de pedir</h2>
+ <details><summary>Como faço para pedir?</summary><p>Escolha os itens no formulário acima e toque em enviar: a mensagem já sai pronta no WhatsApp da loja.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, porque variam conforme o item e a quantidade. Pergunte no WhatsApp.</p></details>
+ <details><summary>Vocês aceitam encomendas?</summary><p>Sim, a placa da loja diz que aceitamos encomendas. Conte o que precisa e para quando.</p></details>
+ <details><summary>Fazem coffee break?</summary><p>Sim, coffee break está na placa da loja. Mande a data e o número de pessoas no WhatsApp.</p></details>
+ <details><summary>Fazem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Onde fica e que horas abre?</summary><p>Rua Correia Pinto, 41, Centro, Lages. Abre de segunda a sábado, a partir das 7h30. Domingo fechado.</p></details>
+</div></section>
+
+<section class="hor esc"><div class="wrap"><div class="g">
+ <div>
+  <p class="rot">Horário e endereço</p>
+  <h2>Passe aqui</h2>
+  <address>R. Correia Pinto, 41<br>Centro, Lages, SC<br>CEP 88502-201</address>
+  <a class="btn" data-btn href="https://wa.me/5549933807610?text=Oi!%20Vim%20pelo%20site%20da%20O%20Nosso%20P%C3%A3o." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+ </div>
+ <table>
+  <tr><td>Segunda a sexta</td><td>7h30 às 19h15</td></tr>
+  <tr><td>Sábado</td><td>7h30 às 18h15</td></tr>
+  <tr><td>Domingo</td><td>Fechado</td></tr>
+ </table>
+</div></div></section>
+
+<footer>O Nosso Pão · R. Correia Pinto, 41 · Centro · Lages, SC</footer>
+
+<div class="fixo" id="fixo"><a class="btn" data-btn href="https://wa.me/5549933807610?text=Oi!%20Vim%20pelo%20site%20da%20O%20Nosso%20P%C3%A3o%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>
+(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})();
+</script>
+<script src="kit.js" defer></script>
+</body>
+</html>
